@@ -12,7 +12,7 @@ logger = get_logger(__name__)
 class LLMClient:
     def __init__(self) -> None:
         settings = get_settings()
-        self.api_key = settings.groq_api_key          # ← .env এ GROQ_API_KEY
+        self.api_key = settings.groq_api_key       
         self.model_name = "llama-3.3-70b-versatile"   # Text model
         self.vision_model = "meta-llama/llama-4-scout-17b-16e-instruct"  # Vision model
 
